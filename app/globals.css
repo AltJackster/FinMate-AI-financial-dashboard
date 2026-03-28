@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+/* ─── Theme tokens ─────────────────────────────────────────────────────────── */
+@theme {
+  --color-bg:        #04000e;
+  --color-surface:   #0c0520;
+  --color-border:    rgba(255, 255, 255, 0.08);
+  --color-purple-50:  #f5f3ff;
+  --color-purple-400: #a78bfa;
+  --color-purple-500: #8b5cf6;
+  --color-purple-600: #7c3aed;
+  --color-purple-900: #2e1065;
+}
+
+/* ─── Base ──────────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { height: 100%; }
+
+body {
+  background-color: #04000e;
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+  height: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #4c1d95; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #7c3aed; }
+
+/* ─── Glass card ────────────────────────────────────────────────────────────── */
+.glass {
+  background: linear-gradient(135deg, rgba(20, 8, 50, 0.85) 0%, rgba(10, 4, 30, 0.9) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.glass:hover {
+  border-color: rgba(139, 92, 246, 0.25);
+}
+
+/* ─── Glow effects ──────────────────────────────────────────────────────────── */
+.glow-purple {
+  box-shadow:
+    0 0 30px rgba(124, 58, 237, 0.2),
+    0 4px 24px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.glow-green { box-shadow: 0 0 20px rgba(16, 185, 129, 0.25); }
+.glow-red   { box-shadow: 0 0 20px rgba(239, 68, 68, 0.25); }
+.glow-blue  { box-shadow: 0 0 20px rgba(59, 130, 246, 0.25); }
+
+/* ─── Gradient text ─────────────────────────────────────────────────────────── */
+.gradient-text {
+  background: linear-gradient(135deg, #c4b5fd 0%, #818cf8 40%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Subtle grid background ────────────────────────────────────────────────── */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(139, 92, 246, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 92, 246, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: center center;
+}
+
+/* ─── Sidebar active glow ───────────────────────────────────────────────────── */
+.nav-active {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.25), rgba(99, 102, 241, 0.15));
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  box-shadow: 0 0 16px rgba(124, 58, 237, 0.15), inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+/* ─── Stat card accent ──────────────────────────────────────────────────────── */
+.stat-card {
+  background: linear-gradient(135deg, rgba(20, 8, 55, 0.9) 0%, rgba(12, 5, 35, 0.95) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.03),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* ─── Toggle switch ─────────────────────────────────────────────────────────── */
+.toggle-track {
+  transition: background 0.2s;
+}
